@@ -1,0 +1,43 @@
+{
+  "id": "pm-skills",
+  "name": "PM Skills",
+  "displayName": "产品经理工作助手技能包",
+  "version": "0.1.0",
+  "description": "面向互联网大厂产品经理的工作助手 Skill 集合，覆盖日报周报、PRD、数据分析、决策记录、会议筹备、跨团队沟通",
+  "main": "src/index.js",
+  "skills": "./skills",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true,
+        "description": "是否启用 PM Skills"
+      },
+      "userName": {
+        "type": "string",
+        "description": "你的名字（用于个性化输出）"
+      },
+      "team": {
+        "type": "string",
+        "description": "你的团队名称"
+      },
+      "company": {
+        "type": "string",
+        "description": "公司/BU 名称"
+      },
+      "role": {
+        "type": "string",
+        "enum": ["pm", "pm-lead", "pm-director"],
+        "default": "pm-lead",
+        "description": "职级角色（影响输出深度和管理视角）"
+      },
+      "reportFormat": {
+        "type": "string",
+        "enum": ["feishu", "markdown", "plain"],
+        "default": "feishu",
+        "description": "日报/周报默认输出格式"
+      }
+    }
+  }
+}
