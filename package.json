@@ -1,8 +1,12 @@
 {
-  "name": "openclaw-plugin-pm-skills",
+  "name": "pm-skills",
   "version": "0.1.0",
   "description": "互联网产品经理工作助手 Skill 包 - 覆盖日常事务、产品工作、数据分析、沟通协作",
   "main": "src/index.js",
+  "openclaw": {
+    "extensions": ["./src/index.js"],
+    "skills": "./skills"
+  },
   "scripts": {
     "build": "echo 'No build needed - skill-only plugin'"
   },
